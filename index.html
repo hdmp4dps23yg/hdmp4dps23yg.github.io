@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九1免费电脑网页版在线观看_九1网页版电脑端使用指南_免费在线观看平台解析</title>
+<meta name="description" content="九1免费电脑网页版在线观看专题页，系统介绍九1在电脑浏览器中的观看方式、画质表现、频道分类与使用要点，帮助用户快速了解这一免费在线观看平台的实际体验。">
+<meta name="keywords" content="九1免费电脑网页版在线观看,九1网页版,电脑端在线观看,免费观看平台">
+<meta name="robots" content="index,follow">
+<meta name="author" content="九一观看指南编辑部">
+<meta property="og:title" content="九1免费电脑网页版在线观看_九1网页版电脑端使用指南_免费在线观看平台解析">
+<meta property="og:description" content="从电脑浏览器打开九1网页版，了解频道分类、画质设置与免费在线观看的实用要点。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5df5;
+  --brand-dark:#1d3fb8;
+  --brand-soft:#e8eefc;
+  --accent:#0fb8a6;
+  --accent-soft:#e2f7f4;
+  --ink:#182338;
+  --ink-2:#4a5670;
+  --ink-3:#7b869c;
+  --line:#dfe4ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,35,56,.08);
+  --shadow-hover:0 14px 40px rgba(47,93,245,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+h1{font-size:clamp(1.5rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul,ol{margin:0 0 1em;padding-left:1.25em;color:var(--ink-2);}
+li{margin-bottom:.35em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);white-space:nowrap;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+  box-shadow:0 4px 12px rgba(47,93,245,.35);
+}
+.logo span.sub{font-size:.72rem;font-weight:600;color:var(--ink-3);display:block;margin-top:-4px;}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none;}
+nav.main a:focus-visible{box-shadow:0 0 0 3px rgba(47,93,245,.35);}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 12% -10%,rgba(15,184,166,.20),transparent 60%),
+    radial-gradient(1000px 420px at 92% 0%,rgba(47,93,245,.22),transparent 62%),
+    linear-gradient(180deg,#f2f6ff,#f6f8fd 84%);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  box-shadow:0 2px 8px rgba(24,35,56,.05);margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:40em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 8px 20px rgba(47,93,245,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,93,245,.42);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cdd9f8;}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid rgba(47,93,245,.4);outline-offset:2px;}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);border:1px solid #fff;}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem .95rem .8rem;
+  background:linear-gradient(transparent,rgba(10,18,36,.82));
+  color:#eef2ff;font-size:.82rem;font-weight:600;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats div{min-width:88px;}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats small{color:var(--ink-3);font-size:.78rem;}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{margin-bottom:.45rem;}
+.sec-head p{margin:0;}
+
+/* Feature cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.45rem 1.35rem;box-shadow:0 2px 10px rgba(24,35,56,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6f8;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.2rem;
+  margin-bottom:.85rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.4rem;}
+.card p{font-size:.94rem;margin-bottom:0;}
+
+/* Two column content */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.split .fig{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;}
+.split .fig img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split p{font-size:.97rem;}
+
+/* Channel filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid #cfd9f0;background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,245,.3);}
+.chip:focus-visible{outline:3px solid rgba(47,93,245,.35);outline-offset:2px;}
+.grid-media{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;box-shadow:0 2px 10px rgba(24,35,56,.04);
+}
+.media-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.media-card .thumb{position:relative;overflow:hidden;}
+.media-card img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s;}
+.media-card:hover img{transform:scale(1.05);}
+.media-card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,18,36,.75);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.media-card .body{padding:1rem 1.05rem 1.15rem;flex:1;display:flex;flex-direction:column;}
+.media-card h3{font-size:1rem;margin-bottom:.35rem;}
+.media-card p{font-size:.88rem;margin-bottom:.8rem;}
+.media-card .meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  font-size:.78rem;color:var(--ink-3);
+}
+.mini-btn{
+  border:1px solid #d3ddf2;background:#fff;color:var(--brand-dark);
+  font-size:.76rem;font-weight:700;padding:.28rem .65rem;border-radius:8px;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand-soft);}
+.mini-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);font-size:.92rem;
+  padding:2rem;background:#fff;border:1px dashed #c9d6f8;border-radius:var(--radius);
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.85;
+  display:block;margin-bottom:.4rem;line-height:1;
+}
+.step h3{font-size:1rem;margin-bottom:.3rem;}
+.step p{font-size:.88rem;margin:0;}
+
+/* FAQ + like */
+.faq-panel{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:start;}
+.faq-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-item:last-child{border-bottom:0;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+  transition:background .18s;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q:focus-visible{outline:3px solid rgba(47,93,245,.35);outline-offset:-3px;}
+.faq-q .plus{font-size:1.15rem;color:var(--brand);transition:transform .25s;flex:none;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease;}
+.faq-a>div{overflow:hidden;}
+.faq-a p{padding:0 1.15rem 1.05rem;margin:0;font-size:.93rem;}
+.faq-item.open .faq-a{grid-template-rows:1fr;}
+
+.side-card{
+  background:linear-gradient(160deg,#233a86,#2f5df5);color:#eaf0ff;
+  border-radius:var(--radius);padding:1.7rem 1.4rem;box-shadow:var(--shadow-hover);
+}
+.side-card h3{color:#fff;font-size:1.15rem;}
+.side-card p{color:#d5e0ff;font-size:.92rem;}
+.like-row{display:flex;align-items:center;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap;}
+.like-btn{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;
+  padding:.55rem 1.05rem;border-radius:999px;font-weight:700;font-size:.9rem;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{background:rgba(255,255,255,.26);}
+.like-btn[aria-pressed="true"]{background:#fff;color:var(--brand-dark);}
+.like-btn:focus-visible{outline:3px solid rgba(255,255,255,.7);outline-offset:2px;}
+.like-num{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.05rem;}
+.side-card .copy-btn{
+  margin-top:1rem;width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);
+  color:#fff;padding:.6rem;border-radius:10px;font-family:inherit;font-weight:700;font-size:.88rem;
+  cursor:pointer;transition:background .2s;
+}
+.side-card .copy-btn:hover{background:rgba(255,255,255,.22);}
+
+/* Info table */
+.info-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.info-table caption{text-align:left;font-size:.86rem;color:var(--ink-3);padding:.4rem .2rem .9rem;}
+.info-table th,.info-table td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line);}
+.info-table th{background:var(--brand-soft);color:var(--brand-dark);width:34%;font-weight:700;}
+.info-table tr:last-child th,.info-table tr:last-child td{border-bottom:0;}
+
+/* notes */
+.note-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.note{background:#fff;border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.25rem;box-shadow:0 2px 10px rgba(24,35,56,.05);}
+.note h3{font-size:1rem;margin-bottom:.3rem;}
+.note p{font-size:.91rem;margin:0;}
+
+/* Footer */
+footer.site{
+  background:#101a30;color:#c3cde4;padding:clamp(2.4rem,4vw,3.4rem) 0 1.6rem;
+  margin-top:1rem;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+footer.site p{color:#9baac9;font-size:.88rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.45rem;}
+footer.site a{color:#b7c4de;font-size:.88rem;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8595b5;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(47,93,245,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+.to-top:focus-visible{outline:3px solid rgba(47,93,245,.45);outline-offset:2px;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a30;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 10px 30px rgba(10,18,36,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:640px;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .grid-media{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .faq-panel{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 14px 26px rgba(24,35,56,.1);
+    margin-left:0;padding:.6rem 1.2rem 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  nav.main a{padding:.7rem .8rem;border-radius:10px;}
+  .nav-toggle{display:flex;}
+  .cards{grid-template-columns:1fr;}
+  .grid-media{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .note-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .info-table th{width:42%;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .to-top{right:.9rem;bottom:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九一观看指南 首页">
+      <span class="mark" aria-hidden="true">九1</span>
+      <span>九一观看指南<span class="sub">电脑网页版在线观看</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">平台概述</a></li>
+        <li><a href="#features">观看特性</a></li>
+        <li><a href="#channels">频道分类</a></li>
+        <li><a href="#guide">操作指南</a></li>
+        <li><a href="#quality">画质解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="pageTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>电脑端免费在线观看专题</span>
+        <h1 id="pageTitle">九1免费电脑网页版在线观看</h1>
+        <p class="lead">不必额外安装客户端，在电脑浏览器中输入地址即可进入九1网页版，按分类浏览频道、按需切换清晰度。本篇围绕九1免费电脑网页版在线观看的实际体验展开，从打开方式、界面结构到播放细节逐一梳理，帮助第一次接触电脑网页版的用户快速上手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看频道分类</a>
+          <a class="btn btn-ghost" href="#guide">阅读操作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><small>内容分区</small></div>
+          <div><b>1080P</b><small>常见清晰度</small></div>
+          <div><b>免安装</b><small>浏览器直达</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=70" alt="笔记本电脑浏览器中打开九1网页版在线观看页面的场景" width="1000" height="625" loading="eager">
+        <figcaption>电脑浏览器直达，无需下载额外程序即可开始浏览</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Platform Overview</span>
+        <h2 id="overviewTitle">什么是九1免费电脑网页版在线观看</h2>
+        <p>理解网页版与客户端版本的差别，是判断它是否适合自己的第一步。</p>
+      </div>
+      <div class="split">
+        <div class="reveal">
+          <p>九1免费电脑网页版在线观看，指的是用户通过电脑端浏览器（如 Edge、Chrome、Firefox 等）访问九1的网页地址，在浏览器内直接完成浏览、选择与播放的观看方式。与需要下载安装的独立客户端相比，网页版把运行环境交给浏览器，页面加载完成后即可使用，省去了安装包体积、系统兼容性与升级维护的顾虑。</p>
+          <p>从界面结构看，九1网页版把内容组织为若干横向分区：顶部为栏目导航，中部依次是推荐区、分类区与更新区，播放页则在独立窗口中承载播放器与剧集列表。这种结构对电脑大屏较为友好，宽屏下可同时呈现更多封面卡片，减少翻页次数；窗口缩小到一半宽度时，卡片会按栅格自动降列，仍保持可读。</p>
+          <p>对经常在多台电脑之间切换的用户来说，网页版的另一项便利在于记录随账号与浏览器保存，不必在每台设备上重复安装。若只想临时查看某个频道，打开浏览器输入网址即可，用完关闭标签页，不占用本地存储与后台进程，这也是不少人偏好九1免费电脑网页版在线观看的主要原因。</p>
+        </div>
+        <figure class="fig reveal">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="电脑屏幕中展示九1网页版分类导航与内容卡片的界面" width="900" height="675" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Key Features</span>
+        <h2 id="featuresTitle">电脑网页版在线观看的四项核心特性</h2>
+        <p>网页版并非简单地把移动端页面放大，它在信息密度、键鼠操作与播放控制上做了取舍。</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">⤓</div>
+          <h3>免安装直达</h3>
+          <p>在地址栏输入网址即可进入九1网页版，不需要下载安装包，也不依赖特定操作系统，Windows、macOS 与主流 Linux 桌面环境均可正常打开。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">▦</div>
+          <h3>宽屏多列布局</h3>
+          <p>电脑端利用横向空间呈现多列封面，一屏可浏览更多内容；调整浏览器窗口宽度时，栅格随断点自动重排，避免卡片被挤压变形。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">⌨</div>
+          <h3>键鼠操作友好</h3>
+          <p>播放页支持点击进度条跳转、悬停查看集数信息，配合键盘方向键与空格可完成基础控制，长时间观看时比触屏点按更省力。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>清晰度可切换</h3>
+          <p>在网络波动时可在播放器内切换清晰度档位，画面与声音同步调整；网络恢复后再切回高清，无需退出当前播放页重新进入。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">⟳</div>
+          <h3>更新节奏集中</h3>
+          <p>更新区按时间顺序排列近期上架内容，便于一次性查看当日与近几日的变动，不必在多个栏目之间来回跳转比对。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>浏览记录留存</h3>
+          <p>在浏览器允许本地存储的前提下，看过的条目会以列表形式保留，下一次进入九1网页版时可直接从记录继续，减少重复查找。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Channel Index</span>
+        <h2 id="channelsTitle">九1网页版频道分类一览</h2>
+        <p>点击下方标签可按类别筛选，筛选结果会即时更新，便于快速定位感兴趣的内容方向。</p>
+      </div>
+      <div class="filters" role="group" aria-label="频道分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="film" aria-pressed="false">影视专区</button>
+        <button class="chip" data-cat="doc" aria-pressed="false">纪实现场</button>
+        <button class="chip" data-cat="sport" aria-pressed="false">竞技回看</button>
+        <button class="chip" data-cat="life" aria-pressed="false">生活频道</button>
+      </div>
+      <div class="grid-media" id="mediaGrid">
+        <article class="media-card" data-cat="film">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="九1影视专区分类下的电影海报式封面展示" width="800" height="450" loading="lazy">
+            <span class="badge">影视专区</span>
+          </div>
+          <div class="body">
+            <h3>影视专区：长片与系列合集</h3>
+            <p>按题材与年份分组，系列作品以合集形式集中展示，方便连续观看与顺序切换。</p>
+            <div class="meta"><span>更新频繁</span><button class="mini-btn fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="九1纪实现场频道中的自然与人文纪录画面" width="800" height="450" loading="lazy">
+            <span class="badge">纪实现场</span>
+          </div>
+          <div class="body">
+            <h3>纪实现场：自然与人文观察</h3>
+            <p>以专题形式收录自然、城市与人文题材，单集结构清晰，适合大屏静心浏览。</p>
+            <div class="meta"><span>专题聚合</span><button class="mini-btn fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="sport">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="九1竞技回看频道中的体育赛事现场画面" width="800" height="450" loading="lazy">
+            <span class="badge">竞技回看</span>
+          </div>
+          <div class="body">
+            <h3>竞技回看：赛事片段与集锦</h3>
+            <p>赛后按场次整理回看入口，配合简短的比分与时间标记，便于快速定位关键节点。</p>
+            <div class="meta"><span>赛后整理</span><button class="mini-btn fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="life">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=800&q=70" alt="九1生活频道中的美食与日常场景画面" width="800" height="450" loading="lazy">
+            <span class="badge">生活频道</span>
+          </div>
+          <div class="body">
+            <h3>生活频道：美食与日常</h3>
+            <p>收录烹饪、居家与出行类短片，单集时长较短，适合午休或碎片时间播放。</p>
+            <div class="meta"><span>短内容为主</span><button class="mini-btn fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="film">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="九1影视专区中经典系列片的封面与集数列表" width="800" height="450" loading="lazy">
+            <span class="badge">影视专区</span>
+          </div>
+          <div class="body">
+            <h3>经典重看：修复与重编</h3>
+            <p>把年代较早的作品按主题重新编组，页面标注画幅与音轨信息，便于挑选观看。</p>
+            <div class="meta"><span>主题编组</span><button class="mini-btn fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="九1纪实现场中夜间自然风貌的纪录影像" width="800" height="450" loading="lazy">
+            <span class="badge">纪实现场</span>
+          </div>
+          <div class="body">
+            <h3>夜色专题：低光影像赏析</h3>
+            <p>聚焦夜间与低照度拍摄内容，对显示器对比度呈现有一定参考意义。</p>
+            <div class="meta"><span>画质参考</span><button class="mini-btn fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Getting Started</span>
+        <h2 id="guideTitle">电脑端打开九1网页版的操作步骤</h2>
+        <p>按下面四步操作，即可完成从打开页面到进入播放的完整流程。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>打开浏览器</h3>
+          <p>在电脑桌面启动任意一款现代浏览器，建议使用近两年内更新的版本，以获得更好的视频解码支持。</p>
+        </article>
+        <article class="step reveal">
+          <h3>访问网页版</h3>
+          <p>在地址栏输入九1网页版地址并回车，等待首页分区与封面加载完成，注意核对地址完整性。</p>
+        </article>
+        <article class="step reveal">
+          <h3>选择内容</h3>
+          <p>通过顶部栏目或中部分类定位感兴趣的分区，点击封面进入详情，查看简介与集数列表。</p>
+        </article>
+        <article class="step reveal">
+          <h3>开始播放</h3>
+          <p>点击播放按钮进入播放页，根据网络情况在播放器内选择清晰度，必要时开启全屏获得更大画面。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem;">
+        <figure class="fig reveal">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="用户在电脑浏览器中操作九1网页版选择清晰度并全屏播放" width="900" height="675" loading="lazy">
+        </figure>
+        <div class="reveal">
+          <h3>使用过程中的三个实用细节</h3>
+          <p>第一，播放页进入全屏后，鼠标移动到画面底部可唤出控制条，再次移动鼠标到画面外会自动隐藏，减少遮挡。第二，若出现加载缓慢，先检查浏览器是否开启了过多扩展，部分广告拦截类扩展可能影响播放器脚本运行，可尝试临时关闭后再刷新。</p>
+          <p>第三，部分条目提供多档清晰度，电脑屏幕分辨率较高时优先选择高码率档位；如果画面出现卡顿，先降低一档再观察，通常比直接刷新更省时间。掌握这些细节后，九1免费电脑网页版在线观看的整体体验会顺畅很多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality -->
+  <section id="quality" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Quality &amp; Network</span>
+        <h2 id="qualityTitle">画质表现与网络环境的关系</h2>
+        <p>同样的清晰度档位，在不同网络与显示器条件下观感差异明显，了解原因有助于快速调整。</p>
+      </div>
+      <div class="split">
+        <div class="reveal">
+          <p>网页版播放依赖浏览器的媒体解码能力与网络带宽。一般来说，1080P 档位建议稳定的宽带连接；若家庭网络同时有多个设备在用，播放页可能自动回落至较低档位，以保证连续播放不中断。此时手动切换档位未必能立即提升画质，等待网络空闲后重新切换往往更有效。</p>
+          <p>显示器的尺寸与亮度也会影响主观清晰度。同为 1080P，在 24 英寸屏幕上看起来比 32 英寸更锐利；夜间观看时可适当调低屏幕亮度，并保持环境光柔和，减少眼睛疲劳。若使用外接显示器，建议在系统显示设置中确认分辨率与刷新率处于推荐值。</p>
+          <p>此外，浏览器窗口本身的大小也会影响页面渲染效率。在全屏与多个标签页并存时，后台标签可能被系统降频，画面切换可能略微迟滞。观看时保留少量标签页，并把播放页置于前台，是简单有效的做法。</p>
+        </div>
+        <div class="reveal">
+          <table class="info-table">
+            <caption>常见网络条件下建议的清晰度档位（经验值，仅供参考）</caption>
+            <tbody>
+              <tr><th scope="row">20 Mbps 以下</th><td>优先选择标清档，画面更连贯</td></tr>
+              <tr><th scope="row">20–50 Mbps</th><td>可稳定使用高清档，切换频道较流畅</td></tr>
+              <tr><th scope="row">50–100 Mbps</th><td>建议使用 1080P，加载等待明显减少</td></tr>
+              <tr><th scope="row">100 Mbps 以上</th><td>可尝试最高档位，配合全屏观看</td></tr>
+              <tr><th scope="row">公共无线网络</th><td>建议降低档位，避免频繁缓冲</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section aria-labelledby="notesTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Viewing Notes</span>
+        <h2 id="notesTitle">线上观看的四点提醒</h2>
+        <p>合理的使用习惯能减少不必要的麻烦，也能延长设备使用寿命。</p>
+      </div>
+      <div class="note-grid">
+        <article class="note reveal">
+          <h3>留意浏览器版本</h3>
+          <p>过旧的浏览器可能缺少新版媒体解码支持，出现画面黑屏或只有声音的情况，更新版本通常即可解决。</p>
+        </article>
+        <article class="note reveal">
+          <h3>控制连续观看时长</h3>
+          <p>电脑前久坐观看容易疲劳，建议每隔一段时间起身活动，把屏幕距离保持在合适范围。</p>
+        </article>
+        <article class="note reveal">
+          <h3>谨慎对待弹窗</h3>
+          <p>遇到要求下载未知程序或填写敏感信息的弹出层，直接关闭标签页即可，不必继续操作。</p>
+        </article>
+        <article class="note reveal">
+          <h3>善用浏览记录</h3>
+          <p>浏览记录可帮助你快速回到上次的条目，但共用电脑时建议定期清理，保护个人使用痕迹。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于九1免费电脑网页版在线观看的常见问题</h2>
+        <p>整理用户问得较多的几个问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq-panel">
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" aria-controls="a1" id="q1">九1网页版必须安装插件吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="a1" role="region" aria-labelledby="q1"><div><p>正常访问与播放不需要额外安装插件，现代浏览器已内置所需的媒体播放能力。只有当浏览器版本过旧或相关组件被禁用时，才需要更新浏览器或恢复默认设置。</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" aria-controls="a2" id="q2">为什么打开页面后封面加载很慢？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="a2" role="region" aria-labelledby="q2"><div><p>封面多为图片资源，加载速度受网络与缓存影响。可以尝试刷新页面、清理浏览器缓存，或检查是否开启了会拦截图片加载的扩展程序。首次访问通常比再次访问慢一些。</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" aria-controls="a3" id="q3">电脑端和移动端的频道内容一致吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="a3" role="region" aria-labelledby="q3"><div><p>分类结构基本一致，但电脑端利用宽屏能展示更多列与更多信息，部分以合集形式组织的专区在电脑端浏览更方便。移动端则更强调单列阅读与触控操作。</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" aria-controls="a4" id="q4">播放时声音正常但画面黑屏怎么办？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="a4" role="region" aria-labelledby="q4"><div><p>先确认浏览器是否为较新版本，再尝试关闭硬件加速后重启浏览器，或换用另一款浏览器打开同一页面进行对比。若仅个别条目出现该情况，通常是该条目的编码方式较特殊，切换清晰度或换条目即可。</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" aria-controls="a5" id="q5">九1免费电脑网页版在线观看需要登录吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="a5" role="region" aria-labelledby="q5"><div><p>浏览与观看的基础功能通常无需登录即可使用。若希望跨设备同步记录或保存收藏，可再考虑登录，具体以页面实际提供的功能为准。</p></div></div>
+          </div>
+        </div>
+        <aside class="side-card reveal" aria-label="页面互动">
+          <h3>这份指南对你有帮助吗</h3>
+          <p>点击下方按钮表达你的看法，数字会即时更新，也可以复制本页链接分享给同样使用电脑网页版的朋友。</p>
+          <div class="like-row">
+            <button class="like-btn" id="likeBtn" aria-pressed="false" aria-label="点赞本页">有帮助</button>
+            <span class="like-num" id="likeNum">128</span>
+            <span style="font-size:.82rem;color:#c3d2ff;">次认可</span>
+          </div>
+          <button class="copy-btn" id="copyBtn">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>九一观看指南</h4>
+        <p>围绕九1免费电脑网页版在线观看整理使用说明、频道结构与画质建议，内容以浏览器端实际体验为基础，帮助读者更高效地使用网页版。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#overview">平台概述</a></li>
+          <li><a href="#features">观看特性</a></li>
+          <li><a href="#channels">频道分类</a></li>
+          <li><a href="#guide">操作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#quality">画质与网络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>建议使用较新版本浏览器</li>
+          <li>合理控制连续观看时长</li>
+          <li>不随意下载未知程序</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一观看指南 · 内容为使用说明与经验整理</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"九一观看指南",
+      "alternateName":"九1免费电脑网页版在线观看指南",
+      "inLanguage":"zh-CN",
+      "description":"介绍九1免费电脑网页版在线观看的打开方式、频道分类、画质设置与常见问题。",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"Article",
+      "headline":"九1免费电脑网页版在线观看",
+      "about":"九1网页版电脑端在线观看",
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Organization","name":"九一观看指南编辑部"},
+      "publisher":{"@type":"Organization","name":"九一观看指南"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"九1网页版必须安装插件吗？","acceptedAnswer":{"@type":"Answer","text":"正常访问与播放不需要额外安装插件，现代浏览器已内置所需的媒体播放能力。"}},
+        {"@type":"Question","name":"为什么打开页面后封面加载很慢？","acceptedAnswer":{"@type":"Answer","text":"封面加载速度受网络与缓存影响，可尝试刷新页面或清理浏览器缓存。"}},
+        {"@type":"Question","name":"九1免费电脑网页版在线观看需要登录吗？","acceptedAnswer":{"@type":"Answer","text":"浏览与观看的基础功能通常无需登录即可使用，登录主要用于跨设备同步。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!open));
+      mainNav.classList.toggle('open', !open);
+      navToggle.setAttribute('aria-label', !open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.matchMedia('(max-width:768px)').matches){
+          navToggle.setAttribute('aria-expanded','false');
+          mainNav.classList.remove('open');
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Channel filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#mediaGrid .media-card'));
+  var grid = document.getElementById('mediaGrid');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-cat');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = cat === 'all' || card.getAttribute('data-cat') === cat;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      var tip = document.getElementById('emptyTip');
+      if(visible === 0){
+        if(!tip){
+          tip = document.createElement('div');
+          tip.id = 'emptyTip';
+          tip.className = 'empty-tip';
+          tip.textContent = '该分类暂无展示内容，可切换其他分类查看。';
+          grid.appendChild(tip);
+        }
+      }else if(tip){
+        tip.remove();
+      }
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.textContent = !on ? '已收藏' : '收藏';
+      showToast(!on ? '已加入收藏，下次可从记录中快速找到' : '已取消收藏');
+    });
+  });
+
+  /* Likes */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  if(likeBtn && likeNum){
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(likeNum.textContent, 10) || 0;
+      likeBtn.setAttribute('aria-pressed', String(!on));
+      likeBtn.textContent = !on ? '已认可' : '有帮助';
+      likeNum.textContent = String(on ? Math.max(0, n - 1) : n + 1);
+      showToast(!on ? '感谢你的认可' : '已取消认可');
+    });
+  }
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('链接已复制，可粘贴分享'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+      }else{
+        fallbackCopy(url, done);
+      }
+    });
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      item.classList.toggle('open', !open);
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      var y = window.scrollY || document.documentElement.scrollTop;
+      toTop.classList.toggle('show', y > 480);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Reveal on scroll */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
